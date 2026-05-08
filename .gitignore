@@ -1,0 +1,33 @@
+# CMake build directory
+build/
+cmake-build-*/
+
+# Compiled object files
+*.o
+*.obj
+
+# Executables / firmware
+*.elf
+*.uf2
+*.bin
+*.hex
+*.map
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!pico_sdk_import.cmake
+!CMakeLists.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
